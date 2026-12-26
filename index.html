@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixtureproof · Football permutations</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><div class="wrap space">
+<div class="logo"><svg viewBox="0 0 32 32" width="31" height="31" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#162440"/><path d="M5 7h22M5 16h22M5 25h22" stroke="#c9ff71" stroke-width="3"/><path d="M10 7v9h11v9" stroke="white" fill="none" stroke-width="3"/></svg>Fixtureproof</div>
+<div class="row"><a href="#notes" data-t="rules"></a><button id="lang">简体中文</button></div>
+</div></header>
+<main class="wrap">
+<div class="bar">
+<label><span data-t="schedule"></span><select id="preset"></select></label>
+<label><span data-t="team"></span><select id="target"></select></label>
+<label><span data-t="places"></span><select id="slots"></select></label>
+<button id="edit" aria-expanded="false" aria-controls="editor" data-t="edit"></button>
+<button id="download" class="primary" data-t="save" disabled></button>
+</div>
+<section id="editor" class="card" hidden>
+<h2 data-t="create"></h2>
+<p data-t="instructions"></p>
+<div id="draft" class="space" hidden><p data-t="draft"></p><button id="discard" data-t="discard"></button></div>
+<div class="pair">
+<label><span data-t="scores"></span><textarea rows="6" id="scores" maxlength="1500" spellcheck="false"></textarea></label>
+<label><span data-t="matches"></span><textarea rows="6" id="matches" maxlength="5000" spellcheck="false"></textarea></label>
+</div>
+<div class="space"><label><span data-t="file"></span><input id="file" type="file" accept=".json,application/json"></label>
+<button id="use" class="primary" data-t="use"></button></div>
+<p id="invalid" role="alert" hidden></p>
+</section>
+<section class="hero">
+<div><div id="kicker"></div><h1 id="headline"></h1>
+<p id="caption"></p></div>
+<div id="figures" aria-live="polite"></div>
+</section>
+<section id="history" class="card" hidden>
+<div class="space"><label><span data-t="history"></span><select id="step"></select></label>
+<button id="next" data-t="next"></button></div>
+<p id="historic"></p></section>
+<p id="message" role="status"></p>
+<div class="split">
+<div>
+<section class="card">
+<div class="space"><h2 data-t="locks"></h2><button id="reset" data-t="reset"></button></div>
+<p data-t="lockHelp"></p>
+<div id="fixtures"></div>
+</section>
+<section class="card valid">
+<h2 data-t="minimum"></h2>
+<p data-t="minHelp"></p>
+<div id="goals" class="row"></div>
+<div id="proof"></div>
+</section>
+</div>
+<section class="card valid" id="board">
+<div class="space"><h2 id="mapTitle"></h2><button id="back" data-t="back" hidden></button></div>
+<p id="explain"></p>
+<div id="grid"></div>
+<div id="replay" aria-live="polite">
+<div class="space"><h3 data-t="replay"></h3><strong id="verdict"></strong></div>
+<p id="reason"></p>
+<div id="points"></div>
+</div>
+<details id="full"><summary data-t="show"></summary><ol id="lines"></ol></details>
+</section>
+</div>
+<section id="notes">
+<h2 data-t="rules"></h2>
+<p data-t="note1"></p><p data-t="note2"></p><p data-t="note3"></p>
+<a href="https://matildas.com.au/news/whats-needed-ensure-matildas-advance-knockouts-fifa-womens-world-cup-2023tm" data-t="source"></a> · <a href="https://aleagues.com.au/news/aleague-men-state-of-play-round-26-premiership-top-six-top-four-elimination-finals/" data-t="league"></a> · <a href="LICENSE">MIT</a>
+</section>
+</main>
+<script type="module" src="app.mjs"></script>
+</body></html>

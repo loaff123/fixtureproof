@@ -1,0 +1,6 @@
+# Release gates
+
+1. Reproduce the 2023 Australia final group round on points alone. Distinguish safe, tied across the cutoff, and out. Condition on locked matches. Never claim official tiebreak resolution or probabilities.
+2. Match every category count and every one-match swing count to independent enumeration on at least 500 seeded small schedules. For every attainable category find a minimum-cardinality set of additional exact results forcing that category. Check minimality independently on 200+ small schedules and replay necessity examples. Reject damaged evidence.
+3. Compare with full enumeration on identical medium inputs on one CPU thread. Measure runtime and state costs, include a case where compression loses. Exercise 30 fixtures, repeated pairings, already settled tables and an explicit resource failure. At least one 12-game open schedule must complete in under two seconds p95 over 20 calls. Never convert budget exhaustion into a negative answer.
+4. Offline example and checker, editable inputs, browser pinning and replay, a bilingual experience with keyboard support, actual exports and clean reload under /fixtureproof/. Test desktop and phone widths, console and selected accessibility rules. Review dependencies, rights, behaviour and edge cases. Clean rebuild before release. Hosted checks separate.
