@@ -1,5 +1,7 @@
 # Fixtureproof
 
+[Explore the fixtures · 打开交互演示](https://loaff123.github.io/fixtureproof/)
+
 With twelve games left in the Australian men's league in April 2024, only **three fixtures** could change Melbourne City's top-six status on points. Two were City's own matches. The third was Melbourne Victory against Western Sydney Wanderers.
 
 Fixtureproof counts every win, draw and loss combination for a chosen team. It finds a shortest list of exact results that would force a verdict and shows how it can fail when you remove one condition. Use it to check a club's run-in or explain why a parallel match matters.
